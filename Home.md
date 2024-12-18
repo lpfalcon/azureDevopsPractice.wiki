@@ -1,4 +1,4 @@
- ##Welcome to the azureDevopsPractice wiki!
+#  Welcome to the azureDevopsPractice wiki!
  At our online retail store, we offer a **wide range of products** to meet the **needs of our customers**. Our selection includes everything from *clothing and accessories to electronics, home decor, and more*.
     
  We pride ourselves on providing a seamless shopping experience for our customers. Our website offers the following benefits:
@@ -19,7 +19,7 @@
  | Seattle | Gardening | 10.00am-08.30pm  |
  | New York | Furniture Specialists  | 10.00am-09.00pm |
     
- ## Our Store Qualities
+##  Our Store Qualities
  - We're committed to providing high-quality products
  - Our products are offered at affordable prices 
  - We work with reputable suppliers and manufacturers 
