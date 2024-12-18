@@ -26,7 +26,7 @@
  - We ensure that our products meet our strict standards for quality and durability. 
  - Plus, we regularly offer sales and discounts to help you save even more.
     
- #Summary
+#  Summary
  Thank you for choosing our online retail store for your shopping needs. We look forward to serving you!
 
 
